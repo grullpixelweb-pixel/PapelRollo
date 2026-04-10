@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roll Master - El Desafío del Papel</title>
+    <meta name="description" content="Desenrolla el papel higiénico lo más rápido que puedas. ¡4 niveles de pura adrenalina!">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <header>
+            <h1 id="game-title">ROLL <span>MASTER</span></h1>
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="label">Nivel</span>
+                    <span id="level-display" class="value">1/4</span>
+                </div>
+                <div class="stat-item">
+                    <span class="label">Vueltas</span>
+                    <span id="progress-display" class="value">0 / 20</span>
+                </div>
+            </div>
+        </header>
+
+        <main id="game-container">
+            <div id="roll-holder">
+                <div id="toilet-paper-roll">
+                    <div id="roll-core"></div>
+                    <div id="roll-layers"></div>
+                </div>
+            </div>
+            <div id="paper-strip-container">
+                <div id="paper-strip"></div>
+            </div>
+            
+            <div id="interaction-zone">
+                <div class="swipe-hint">
+                    <div class="arrow"></div>
+                    <span>Desliza hacia abajo</span>
+                </div>
+            </div>
+        </main>
+
+        <div id="overlay" class="hidden">
+            <div class="modal">
+                <h2 id="modal-title">¡Nivel Completado!</h2>
+                <p id="modal-message">Has desenrollado el primer nivel.</p>
+                <button id="next-btn" class="primary-btn">Siguiente Nivel</button>
+            </div>
+        </div>
+
+        <div id="start-screen">
+            <div class="hero">
+                <h1>ROLL MASTER</h1>
+                <p>El juego más relajante (o estresante) de desenrollar papel.</p>
+                <div class="level-info">
+                    <span>Nivel 1 & 2: 20 Vueltas</span>
+                    <span>Nivel 3: 50 Vueltas</span>
+                    <span>Nivel 4: 75 Vueltas</span>
+                </div>
+                <button id="start-btn" class="primary-btn">EMPEZAR DESAFÍO</button>
+            </div>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>

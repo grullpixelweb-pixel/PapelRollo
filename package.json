@@ -1,0 +1,13 @@
+{
+  "name": "roll-master",
+  "version": "1.0.0",
+  "description": "Un juego de desenrollar papel higiénico.",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
